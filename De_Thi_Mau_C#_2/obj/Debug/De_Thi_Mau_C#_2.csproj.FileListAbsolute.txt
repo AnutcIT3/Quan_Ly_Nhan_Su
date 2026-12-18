@@ -1,0 +1,12 @@
+E:\C#Learning\De_Thi_Mau_C#_2\De_Thi_Mau_C#_2\bin\Debug\De_Thi_Mau_C#_2.exe.config
+E:\C#Learning\De_Thi_Mau_C#_2\De_Thi_Mau_C#_2\bin\Debug\De_Thi_Mau_C#_2.exe
+E:\C#Learning\De_Thi_Mau_C#_2\De_Thi_Mau_C#_2\bin\Debug\De_Thi_Mau_C#_2.pdb
+E:\C#Learning\De_Thi_Mau_C#_2\De_Thi_Mau_C#_2\obj\Debug\De_Thi_Mau_C#_2.csproj.AssemblyReference.cache
+E:\C#Learning\De_Thi_Mau_C#_2\De_Thi_Mau_C#_2\obj\Debug\De_Thi_Mau_C#_2.csproj.ResolveComReference.cache
+E:\C#Learning\De_Thi_Mau_C#_2\De_Thi_Mau_C#_2\obj\Debug\De_Thi_Mau_C__2.frmQuanLyNhanVien.resources
+E:\C#Learning\De_Thi_Mau_C#_2\De_Thi_Mau_C#_2\obj\Debug\De_Thi_Mau_C__2.Properties.Resources.resources
+E:\C#Learning\De_Thi_Mau_C#_2\De_Thi_Mau_C#_2\obj\Debug\De_Thi_Mau_C#_2.csproj.GenerateResource.cache
+E:\C#Learning\De_Thi_Mau_C#_2\De_Thi_Mau_C#_2\obj\Debug\De_Thi_Mau_C#_2.csproj.CoreCompileInputs.cache
+E:\C#Learning\De_Thi_Mau_C#_2\De_Thi_Mau_C#_2\obj\Debug\De_Thi_Mau_C#_2.exe
+E:\C#Learning\De_Thi_Mau_C#_2\De_Thi_Mau_C#_2\obj\Debug\De_Thi_Mau_C#_2.pdb
+E:\C#Learning\De_Thi_Mau_C#_2\De_Thi_Mau_C#_2\obj\Debug\De_Thi_Mau_C__2.frmThongKe.resources
